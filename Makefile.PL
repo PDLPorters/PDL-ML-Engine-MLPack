@@ -82,7 +82,7 @@ WriteMakefile(
         'ExtUtils::CppGuess'  => '0.26',
         'PDL'                 => '2.093',
     },
-    TEST_REQUIRES => { 'Test::More' => '0.88', 'PDL::ML' => '0.002' },
+    TEST_REQUIRES => { 'Test::More' => '0.88', 'PDL::ML' => '0.006' },
     PREREQ_PM     => { 'PDL' => '2.093' },
     INC           => '-I. ' . $pdl_inc . ' ' . $cflags,
     LIBS          => [ $libs . ' ' . $blas_libs . ' ' . $cpp_libs ],
