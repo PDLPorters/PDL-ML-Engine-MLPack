@@ -10,7 +10,7 @@ use PDL::Core;
 use PDL::Types;
 use PDL::Slices;
 
-our $VERSION = '0.018';
+our $VERSION = '0.019';
 
 our @EXPORT_OK = qw(
     mlpack_version
